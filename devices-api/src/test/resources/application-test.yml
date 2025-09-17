@@ -1,0 +1,14 @@
+server:
+  port: 8181
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:55432/test-devices
+    username: test-devices
+    password: test-devices
+
+app:
+  auth:
+    basic:
+      username: test
+      password: test

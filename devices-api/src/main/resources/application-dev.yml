@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5832/local-devices
+    username: devices
+    password: devices
+
+app:
+  auth:
+    basic:
+      username: devices
+      password: devices

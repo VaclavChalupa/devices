@@ -1,0 +1,38 @@
+root = true
+
+[*]
+max_line_length = 180
+tab_width = 4
+indent_size = 4
+end_of_line = lf
+charset = utf-8
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.yml]
+indent_size = 2
+
+# intelliJ idea specific options: https://www.jetbrains.com/help/idea/editorconfig.html
+ij_continuation_indent_size = 4
+ij_any_blank_lines_after_imports = 2
+ij_any_else_on_new_line = false
+ij_any_catch_on_new_line = false
+ij_any_finally_on_new_line = false
+ij_any_block_comment_at_first_column = false
+ij_any_line_comment_at_first_column = false
+
+[*.{kt,kts}]
+ktlint_code_style = ktlint_official
+ktlint_standard_no-empty-first-line-in-class-body = disabled
+ktlint_standard_indent = disabled
+ktlint_standard_function-signature = disabled
+ktlint_standard_string-template-indent = disabled
+ktlint_standard_multiline-expression-wrapping = disabled
+ktlint_standard_trailing-comma-on-call-site = disabled
+ktlint_standard_annotation = disabled
+ktlint_standard_no-blank-line-before-rbrace = disabled
+ktlint_standard_no-blank-line-in-list = disabled
+ktlint_standard_argument-list-wrapping = disabled
+ktlint_standard_parameter-list-wrapping = disabled
+ktlint_standard_no-blank-line-in-list = disabled

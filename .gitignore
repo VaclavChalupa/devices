@@ -1,0 +1,12 @@
+# Gradle
+.gradle
+build/
+
+# IntelliJ IDEA
+.idea
+
+# MacOs
+.DS_Store
+
+# JEnv
+.java-version

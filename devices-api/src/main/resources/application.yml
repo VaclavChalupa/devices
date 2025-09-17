@@ -1,0 +1,45 @@
+management:
+  server:
+    port: 9091
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  endpoints:
+    web:
+      base-path: /actuator
+      exposure:
+        include: health,info,status,metrics,prometheus
+  metrics:
+    enable:
+      all: true
+  prometheus:
+    metrics:
+      export:
+        enabled: true
+
+server:
+  port: ${SPRING_BOOT_SERVER_PORT:8080}
+  tomcat:
+    mbeanregistry:
+      enabled: true
+
+spring:
+  application:
+    name: devices-api
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: ${JDBC_DATABASE_URL}
+    username: ${JDBC_DATABASE_USERNAME}
+    password: ${JDBC_DATABASE_PASSWORD}
+  flyway:
+    enabled: true
+    out-of-order: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+
+app:
+  auth:
+    basic:
+      username: ${BASIC_USERNAME}
+      password: ${BASIC_PASSWORD}

@@ -1,0 +1,12 @@
+services:
+  devices-db:
+    image: postgres:16.2
+    restart: always
+    ports:
+      - "5832:5432"
+    environment:
+      POSTGRES_DB: local-devices
+      POSTGRES_PASSWORD: devices
+      POSTGRES_USER: devices
+    volumes:
+      - ./postgres:/docker-entrypoint-initdb.d
